@@ -1,0 +1,19 @@
+{
+  "dataset": "zhihu",
+  "item_num": 4838,
+  "seq_size": 10,
+  "splits": {
+    "test": {
+      "rows": 7911,
+      "npz_sha256": "94371d1415bc50df9b0b7e86ccd202df28f76cb45150be739d90d7f06ceb542a"
+    },
+    "val": {
+      "rows": 7710,
+      "npz_sha256": "c59b59be97f773f4eaedbe2e28238c22e6e7806201b29aac1efb902e1e41b625"
+    },
+    "train": {
+      "rows": 57862,
+      "npz_sha256": "b1e4fed9e3ccb104bc61e7aaeded7ad80aa1d337b6e5bcb4e7bb83a868217220"
+    }
+  }
+}

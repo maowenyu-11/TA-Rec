@@ -1,0 +1,197 @@
+{
+  "selection_metric": "NDCG@20",
+  "validation_patience_checks": 20,
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "tarec": {
+    "yc": {
+      "hidden": 64,
+      "T": 1000,
+      "beta": "cosine",
+      "epochs": [
+        100,
+        30
+      ],
+      "lr": [
+        0.0008,
+        2e-07
+      ],
+      "w": [
+        2,
+        0
+      ],
+      "p": [
+        0.1,
+        0.2
+      ],
+      "aux_ce": 0.3,
+      "dropout": 0.1,
+      "weight_decay": 0.0,
+      "ce_temperature": 0.2,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 0.0,
+      "consistency_weight": 0.1,
+      "edit_sequence_rate": 0.1,
+      "edit_item_rate": 0.1,
+      "candidate_id": "candidate-12"
+    },
+    "ks": {
+      "hidden": 64,
+      "T": 1000,
+      "beta": "linear",
+      "epochs": [
+        30,
+        30
+      ],
+      "lr": [
+        2.5e-05,
+        2.5e-08
+      ],
+      "w": [
+        2,
+        4
+      ],
+      "p": [
+        0.1,
+        0.1
+      ],
+      "aux_ce": 0.0,
+      "dropout": 0.1,
+      "weight_decay": 0.0,
+      "ce_temperature": 0.1,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 0.0,
+      "consistency_weight": 0.1,
+      "edit_sequence_rate": 0.1,
+      "edit_item_rate": 0.1,
+      "sampling_steps": 20,
+      "candidate_id": "candidate-12"
+    },
+    "zhihu": {
+      "hidden": 256,
+      "T": 500,
+      "beta": "linear",
+      "epochs": [
+        100,
+        30
+      ],
+      "lr": [
+        0.001,
+        5e-07
+      ],
+      "w": [
+        2,
+        4
+      ],
+      "p": [
+        0.1,
+        0.1
+      ],
+      "aux_ce": 0.1,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "ce_temperature": 0.1,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 0.0,
+      "consistency_weight": 0.1,
+      "edit_sequence_rate": 0.1,
+      "edit_item_rate": 0.1,
+      "candidate_id": "candidate-12"
+    }
+  },
+  "tdm": {
+    "yc": {
+      "hidden": 64,
+      "T": 2000,
+      "beta": "linear",
+      "epochs": [
+        100
+      ],
+      "lr": [
+        0.0008
+      ],
+      "w": [
+        0
+      ],
+      "p": [
+        0.1
+      ],
+      "aux_ce": 0.3,
+      "dropout": 0.1,
+      "weight_decay": 0.0,
+      "ce_temperature": 0.2,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 0.0,
+      "consistency_weight": 0.1,
+      "edit_sequence_rate": 0.1,
+      "edit_item_rate": 0.1,
+      "candidate_id": "candidate-12"
+    },
+    "ks": {
+      "hidden": 64,
+      "T": 2000,
+      "beta": "linear",
+      "epochs": [
+        30
+      ],
+      "lr": [
+        2.5e-05
+      ],
+      "w": [
+        2
+      ],
+      "p": [
+        0.1
+      ],
+      "aux_ce": 0.0,
+      "dropout": 0.1,
+      "weight_decay": 0.0,
+      "ce_temperature": 0.1,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 0.0,
+      "consistency_weight": 0.1,
+      "edit_sequence_rate": 0.1,
+      "edit_item_rate": 0.1,
+      "sampling_steps": 20,
+      "candidate_id": "candidate-12"
+    },
+    "zhihu": {
+      "hidden": 64,
+      "T": 1000,
+      "beta": "linear",
+      "epochs": [
+        100
+      ],
+      "lr": [
+        0.001
+      ],
+      "w": [
+        6
+      ],
+      "p": [
+        0.1
+      ],
+      "aux_ce": 0.1,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "ce_temperature": 0.1,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 0.0,
+      "consistency_weight": 0.1,
+      "edit_sequence_rate": 0.1,
+      "edit_item_rate": 0.1,
+      "candidate_id": "candidate-12"
+    }
+  }
+}

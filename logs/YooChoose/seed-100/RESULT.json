@@ -1,0 +1,80 @@
+{
+  "status": "completed",
+  "method": "tarec",
+  "dataset": "yc",
+  "seed": 100,
+  "smoke": false,
+  "rows": 55245,
+  "variants": [
+    {
+      "variant": "full",
+      "metrics": {
+        "HR@10": 0.03960539415331704,
+        "NDCG@10": 0.022608512483583705,
+        "HR@20": 0.050140284188614354,
+        "NDCG@20": 0.02527372962345071,
+        "HR@50": 0.06720970223549642,
+        "NDCG@50": 0.02865925236895878
+      },
+      "stage": 1,
+      "selected_epoch": 25,
+      "validation": {
+        "HR@10": 0.23622961579239662,
+        "NDCG@10": 0.1333682271764667,
+        "HR@20": 0.29302771747362044,
+        "NDCG@20": 0.1477885292139393,
+        "HR@50": 0.35770182258797395,
+        "NDCG@50": 0.16067729019101626
+      },
+      "test_evaluations": 1
+    }
+  ],
+  "metrics": {
+    "HR@10": 0.03960539415331704,
+    "NDCG@10": 0.022608512483583705,
+    "HR@20": 0.050140284188614354,
+    "NDCG@20": 0.02527372962345071,
+    "HR@50": 0.06720970223549642,
+    "NDCG@50": 0.02865925236895878
+  },
+  "test_evaluations": 401,
+  "diagnostic_test_evaluations": 400,
+  "selected_checkpoint_test_evaluations": 1,
+  "elapsed_seconds": 19002.61102507543,
+  "historical_reproduction": false,
+  "editing_variant": "full",
+  "setting": {
+    "hidden": 64,
+    "T": 1000,
+    "beta": "cosine",
+    "epochs": [
+      300,
+      100
+    ],
+    "lr": [
+      0.0004,
+      2e-07
+    ],
+    "w": [
+      2,
+      0
+    ],
+    "p": [
+      0.1,
+      0.2
+    ],
+    "aux_ce": 0.25,
+    "dropout": 0.1,
+    "weight_decay": 0.0,
+    "ce_temperature": 0.05,
+    "batch_size": 256,
+    "eval_batch_size": 128,
+    "gradient_clip": 0.0,
+    "consistency_weight": 0.03,
+    "edit_sequence_rate": 0.1,
+    "edit_item_rate": 0.1,
+    "sampling_steps": 20,
+    "candidate_id": "candidate-08",
+    "negative_entropy": 0.0
+  }
+}

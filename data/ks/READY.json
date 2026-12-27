@@ -1,0 +1,25 @@
+{
+  "dataset": "ks",
+  "item_num": 7261,
+  "seq_size": 10,
+  "splits": {
+    "test": {
+      "source_rows": 55346,
+      "retained_rows": 55346,
+      "excluded_rows": 0,
+      "npz_sha256": "0d76bc2118371e1fe5a983e9a8bb3e4bd3f83dd6c8ae3b98a5a1ebb803ea9985"
+    },
+    "val": {
+      "source_rows": 76995,
+      "retained_rows": 67696,
+      "excluded_rows": 9299,
+      "npz_sha256": "500da33ec949f8fc525a1f0c0b8781c7ffeed07f6a08e4c64c969d46eddebc46"
+    },
+    "train": {
+      "source_rows": 604822,
+      "retained_rows": 584551,
+      "excluded_rows": 20271,
+      "npz_sha256": "c953fb657f934d720ae5698e296259bf5542fe0e9e73ec06e942b9f25f21799d"
+    }
+  }
+}

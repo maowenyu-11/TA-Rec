@@ -1,0 +1,79 @@
+{
+  "status": "completed",
+  "method": "tarec",
+  "dataset": "zhihu",
+  "seed": 100,
+  "smoke": false,
+  "rows": 7911,
+  "variants": [
+    {
+      "variant": "full",
+      "metrics": {
+        "HR@10": 0.013651877133105802,
+        "NDCG@10": 0.006718809523926552,
+        "HR@20": 0.026798129187207684,
+        "NDCG@20": 0.010002952884411699,
+        "HR@50": 0.0583996966249526,
+        "NDCG@50": 0.016209565178181253
+      },
+      "stage": 1,
+      "selected_epoch": 50,
+      "validation": {
+        "HR@10": 0.017509727626459144,
+        "NDCG@10": 0.008361682534653433,
+        "HR@20": 0.032036316472114135,
+        "NDCG@20": 0.012013083036651955,
+        "HR@50": 0.06329442282749675,
+        "NDCG@50": 0.01816673653231057
+      },
+      "test_evaluations": 1
+    }
+  ],
+  "metrics": {
+    "HR@10": 0.013651877133105802,
+    "NDCG@10": 0.006718809523926552,
+    "HR@20": 0.026798129187207684,
+    "NDCG@20": 0.010002952884411699,
+    "HR@50": 0.0583996966249526,
+    "NDCG@50": 0.016209565178181253
+  },
+  "test_evaluations": 401,
+  "diagnostic_test_evaluations": 400,
+  "selected_checkpoint_test_evaluations": 1,
+  "elapsed_seconds": 2002.1860641399398,
+  "historical_reproduction": false,
+  "editing_variant": "full",
+  "setting": {
+    "hidden": 64,
+    "T": 500,
+    "beta": "linear",
+    "epochs": [
+      300,
+      100
+    ],
+    "lr": [
+      0.001,
+      0.0001
+    ],
+    "w": [
+      2,
+      4
+    ],
+    "p": [
+      0.1,
+      0.1
+    ],
+    "aux_ce": 0.03,
+    "dropout": 0.1,
+    "weight_decay": 0.0,
+    "ce_temperature": 0.1,
+    "batch_size": 256,
+    "eval_batch_size": 128,
+    "gradient_clip": 1.0,
+    "consistency_weight": 0.0,
+    "edit_sequence_rate": 0.1,
+    "edit_item_rate": 0.1,
+    "sampling_steps": 1,
+    "candidate_id": "candidate-13"
+  }
+}

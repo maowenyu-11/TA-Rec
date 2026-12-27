@@ -1,0 +1,73 @@
+{
+  "selection_metric": "NDCG@20",
+  "validation_patience_checks": 100000,
+  "tarec": {
+    "yc": {
+      "hidden": 64,
+      "T": 1000,
+      "beta": "cosine",
+      "epochs": [
+        300,
+        100
+      ],
+      "lr": [
+        0.0004,
+        2e-07
+      ],
+      "w": [
+        2,
+        0
+      ],
+      "p": [
+        0.1,
+        0.2
+      ],
+      "aux_ce": 0.25,
+      "dropout": 0.1,
+      "weight_decay": 0.0,
+      "ce_temperature": 0.05,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 0.0,
+      "consistency_weight": 0.03,
+      "edit_sequence_rate": 0.1,
+      "edit_item_rate": 0.1,
+      "sampling_steps": 20,
+      "candidate_id": "candidate-08",
+      "negative_entropy": 0.0
+    }
+  },
+  "tdm": {
+    "yc": {
+      "hidden": 64,
+      "T": 2000,
+      "beta": "linear",
+      "epochs": [
+        400
+      ],
+      "lr": [
+        0.0004
+      ],
+      "w": [
+        0
+      ],
+      "p": [
+        0.1
+      ],
+      "aux_ce": 0.75,
+      "dropout": 0.2,
+      "weight_decay": 0.0001,
+      "ce_temperature": 0.07,
+      "batch_size": 256,
+      "eval_batch_size": 128,
+      "gradient_clip": 1.0,
+      "consistency_weight": 0.1,
+      "edit_sequence_rate": 0.05,
+      "edit_item_rate": 0.1,
+      "candidate_id": "candidate-08",
+      "editing_variant": "full",
+      "negative_entropy": 0.0,
+      "sampling_steps": 20
+    }
+  }
+}

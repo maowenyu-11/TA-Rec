@@ -1,0 +1,19 @@
+{
+  "dataset": "yc",
+  "item_num": 9514,
+  "seq_size": 10,
+  "splits": {
+    "test": {
+      "rows": 55245,
+      "npz_sha256": "ef3c15a474716fa37fb7cceeac038dff13e7b8bb40dd3afb70370d7a7a68e11c"
+    },
+    "val": {
+      "rows": 39614,
+      "npz_sha256": "3185973306a93d589a4fa2dc2f45d9988e7c5897a5b89dc1fbd7bb7ac500d84f"
+    },
+    "train": {
+      "rows": 353788,
+      "npz_sha256": "741056d5ab1992bc0068c9a88dd790bcacfaca511f062c83bc7d2a92d66b05e2"
+    }
+  }
+}

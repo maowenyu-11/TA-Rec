@@ -1,0 +1,33 @@
+{
+  "selection_source": "validation",
+  "selection_metric": "NDCG@20",
+  "all_metrics_from_one_checkpoint_per_variant": true,
+  "test_loaded_after_selection": true,
+  "selections": [
+    {
+      "stage": 0,
+      "selected_epoch": 19,
+      "validation": {
+        "HR@10": 0.2745509335854408,
+        "NDCG@10": 0.2660850373487256,
+        "HR@20": 0.27722465138265184,
+        "NDCG@20": 0.2667580761625585,
+        "HR@50": 0.28119829827463955,
+        "NDCG@50": 0.26753745603935297
+      }
+    },
+    {
+      "stage": 1,
+      "selected_epoch": 2,
+      "validation": {
+        "HR@10": 0.2753633892696762,
+        "NDCG@10": 0.2679125325116294,
+        "HR@20": 0.27747577404868823,
+        "NDCG@20": 0.268445494693909,
+        "HR@50": 0.2813607894114866,
+        "NDCG@50": 0.26920527357728447
+      }
+    }
+  ],
+  "planned_test_evaluations": 1
+}
